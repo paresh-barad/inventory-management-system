@@ -1,0 +1,57 @@
+.product-list {
+  margin-top: 30px;
+}
+
+.product-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-item {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-item button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.empty-text {
+  color: #777;
+}
+
+.product-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.divider {
+  color: #999;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.edit-container input {
+  padding: 6px;
+}

@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.app-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.filter-container {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  position: absolute;
+  margin-left: 16%;
+}
+
+.search-input,
+.sort-select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.search-input:focus,
+.sort-select:focus {
+  outline: none;
+  border-color: #007bff;
+}

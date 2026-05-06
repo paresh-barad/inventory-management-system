@@ -1,0 +1,40 @@
+# =========================
+# Backend
+# =========================
+
+backend/bootstrap
+backend/function.zip
+backend/bin/
+backend/dist/
+
+# Go
+*.exe
+*.test
+*.out
+
+# =========================
+# Frontend
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Env
+# =========================
+
+.env

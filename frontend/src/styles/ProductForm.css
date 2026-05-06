@@ -1,0 +1,40 @@
+.product-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.product-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.product-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.product-form button:hover {
+  background-color: #0056b3;
+}
+
+.error-text {
+  color: red;
+  margin-bottom: 10px;
+}
